@@ -1,0 +1,20 @@
+{
+  "name": "vonage_numbers",
+  "package": "vonage-numbers",
+  "version": "1.0.0",
+  "title": "مكتبة vonage_numbers — مكتبة vonage_numbers للغة APL للغة APL",
+  "description": "مكتبة vonage_numbers للغة APL. كلمات عربية للغة APL تلف حزمة vonage_numbers.",
+  "entry": "vonage_numbers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vonage-numbers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vonage_numbers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vonage_numbers"
+}
